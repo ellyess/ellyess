@@ -6,29 +6,18 @@
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:benmoufok.ellyess@gmail.com)
 
 I build Python tools for wind energy and climate data, and I check them against what was actually
-measured. My PhD in Computational Science & Data Science at Imperial College London was co-funded
-by Shell, and it was about correcting reanalysis wind data so the power it predicts matches what
-wind farms really generate.
+measured. PhD in Computational Science & Data Science, Imperial College London.
 
-- [PyVWF](https://github.com/ellyess/PyVWF) is my library for that correction. It turns ERA5 winds
-  into bias-corrected wind power and implements the method from my
-  [2024 paper in *Energy*](https://doi.org/10.1016/j.energy.2024.133759). Since the PhD I've
-  validated it against observed generation in fifteen regions on four continents, and every
-  release is archived on [Zenodo](https://doi.org/10.5281/zenodo.21236619).
-- [Wind Generation Sources](https://ellyess.github.io/wind-generation-sources/) lists where to find
-  observed wind generation data in 164 countries, with the access route, the licence and the known
-  problems for each source. I spent a lot of my PhD finding these, so I published the list. I've
-  reviewed 15 entries myself so far, and the site marks which.
-- [pypsa-eur-wind](https://github.com/ellyess/pypsa-eur-wind) is my fork of the PyPSA-Eur energy
-  system model. It adds wake losses (where turbines slow the wind for the ones behind them),
-  PyVWF's correction, and a way to model offshore wind at a finer resolution than the grid network.
-- [WGAN-Regression](https://github.com/ellyess/WGAN-Regression) is the code from my MSc project,
-  later published as MOR-GANs in *Applied Sciences*. I've since extended it and benchmarked it
-  against newer methods, and the README says where they beat it.
+- [PyVWF](https://github.com/ellyess/PyVWF): bias-corrected wind power from ERA5, the method from
+  my [2024 paper in *Energy*](https://doi.org/10.1016/j.energy.2024.133759)
+- [Wind Generation Sources](https://ellyess.github.io/wind-generation-sources/): where to find
+  observed wind power data in 164 countries
+- [pypsa-eur-wind](https://github.com/ellyess/pypsa-eur-wind): my fork of the PyPSA-Eur energy
+  model, with wake losses and finer offshore wind
+- [WGAN-Regression](https://github.com/ellyess/WGAN-Regression): probabilistic regression with
+  GANs, from my MSc and a [2022 paper](https://doi.org/10.3390/app12189209)
 
-Since mid-2026 I've built much of my new code with Claude Code. I make the scientific decisions
-and every release myself.
+Much of my recent code is built with Claude Code, and I make the scientific decisions.
 
-I'm looking for Python modelling work at a small company, in any field. Weather and energy are
-where my background is, and I'm keen to take the same methods to new problems. I'm based in London
-and happy with remote or hybrid.
+I'm looking for Python modelling work at a small company, in any field. I'm in London and happy
+with remote or hybrid.
