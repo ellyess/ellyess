@@ -29,5 +29,6 @@ wind farms really generate.
 Since mid-2026 I've built much of my new code with Claude Code. I make the scientific decisions
 and every release myself.
 
-I'm looking for Python modelling work at a small company, ideally in climate, weather or energy.
-I'm based in London and happy with remote or hybrid.
+I'm looking for Python modelling work at a small company, in any field. Weather and energy are
+where my background is, and I'm keen to take the same methods to new problems. I'm based in London
+and happy with remote or hybrid.
